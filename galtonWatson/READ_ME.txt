@@ -1,0 +1,2 @@
+The file GaltonWatson.ipynb calculates the generating functions
+GaltonWatsonAsymptotics.ipynb calculates their asymptotics

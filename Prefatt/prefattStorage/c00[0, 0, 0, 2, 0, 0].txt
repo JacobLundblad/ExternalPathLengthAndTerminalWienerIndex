@@ -1,0 +1,1 @@
+-(d1^4*t - 2*d1^4*log(t) + d1^3*log(t)^2 + d1^4*log(t)^2/t - 2*(d1 - 1)^2*d1^2 - 2*d1^3*t + 4*d1^3*log(t) + 2*d1^4*log(t)/t - 2*d1^2*log(t)^2 - 3*d1^3*log(t)^2/t + d1^4/t - 4*d1^3*log(t)/t + d1*log(t)^2 + 3*d1^2*log(t)^2/t - 2*d1^3/t + d1*t - 2*d1*log(t) + 2*d1^2*log(t)/t - d1*log(t)^2/t + 2*d1^2/t - d1/t)*t^d1/t
